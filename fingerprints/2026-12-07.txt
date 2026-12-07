@@ -1,0 +1,9 @@
+Alistara's fingerprint for 7 Dec 2026 (UTC)
+
+Decision trail, newest hash: b87f4b560cd359c5bcd036a63f0749f4d5abc16107253351c6482a856552e5cb
+Check results kept on 6 Dec 2026: sha256 0a141fff7fe39ee62cc3257d0eb54f1026a390bc8f046895e8917b1b4f9b584b
+
+The decision trail is our record of security decisions. Each entry's hash covers every field of it and the entry before it, so this hash changes if any earlier entry does.
+The check results' hash is sha256 over one line per result kept that day, oldest first: id|source|ok|sha256(detail)|sha256(link)|observed_at|at, with the detail and link each hashed as text (empty when there's none), times in UTC to the microsecond, and the lines joined by newlines.
+
+This shows that the record, and that day's results, haven't changed since this was published. It doesn't show that what's in them is true or complete.
